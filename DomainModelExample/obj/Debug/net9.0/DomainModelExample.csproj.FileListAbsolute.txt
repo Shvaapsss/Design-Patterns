@@ -1,0 +1,14 @@
+D:\USM University\C#\DomainModelExample\bin\Debug\net9.0\DomainModelExample.exe
+D:\USM University\C#\DomainModelExample\bin\Debug\net9.0\DomainModelExample.deps.json
+D:\USM University\C#\DomainModelExample\bin\Debug\net9.0\DomainModelExample.runtimeconfig.json
+D:\USM University\C#\DomainModelExample\bin\Debug\net9.0\DomainModelExample.dll
+D:\USM University\C#\DomainModelExample\bin\Debug\net9.0\DomainModelExample.pdb
+D:\USM University\C#\DomainModelExample\obj\Debug\net9.0\DomainModelExample.GeneratedMSBuildEditorConfig.editorconfig
+D:\USM University\C#\DomainModelExample\obj\Debug\net9.0\DomainModelExample.AssemblyInfoInputs.cache
+D:\USM University\C#\DomainModelExample\obj\Debug\net9.0\DomainModelExample.AssemblyInfo.cs
+D:\USM University\C#\DomainModelExample\obj\Debug\net9.0\DomainModelExample.csproj.CoreCompileInputs.cache
+D:\USM University\C#\DomainModelExample\obj\Debug\net9.0\DomainModelExample.dll
+D:\USM University\C#\DomainModelExample\obj\Debug\net9.0\refint\DomainModelExample.dll
+D:\USM University\C#\DomainModelExample\obj\Debug\net9.0\DomainModelExample.pdb
+D:\USM University\C#\DomainModelExample\obj\Debug\net9.0\DomainModelExample.genruntimeconfig.cache
+D:\USM University\C#\DomainModelExample\obj\Debug\net9.0\ref\DomainModelExample.dll
